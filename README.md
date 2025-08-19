@@ -125,6 +125,11 @@ https://youtu.be/DrOJ8oTh4Y8
 - And a lot more
 ---
 
+Do you wanna us to add more? - Just leave a comment under any youtube videos above with:
+"Can you please add ... to qa-career-guide repo?"
+
+And we will be more than glad to add it. 
+
 
 ---
 
