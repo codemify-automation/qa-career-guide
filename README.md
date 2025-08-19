@@ -72,8 +72,8 @@ https://youtu.be/MFxk5BZulVU
 - Basic algorithms to pass an interivew
 
 *Watch:*  
-https://youtu.be/stF0bidL4AU
-https://youtu.be/lTs8uYe7df8
+- https://youtu.be/stF0bidL4AU
+- https://youtu.be/lTs8uYe7df8
 
 ---
 
@@ -118,11 +118,11 @@ https://youtu.be/DrOJ8oTh4Y8
 - Portfolio / LinkedIn tips
 
 *Watch:*    
-https://www.youtube.com/playlist?list=PLveOiEbKQr3JtnKtnDIpl9euaPLghm6Q1
-https://youtu.be/Z-PtvfZ4LeY
-https://youtu.be/IrwBQpZiYJc
-https://youtu.be/DaABxYycGPk
-And a lot more
+- https://www.youtube.com/playlist?list=PLveOiEbKQr3JtnKtnDIpl9euaPLghm6Q1
+- https://youtu.be/Z-PtvfZ4LeY
+- https://youtu.be/IrwBQpZiYJc
+- https://youtu.be/DaABxYycGPk
+- And a lot more
 ---
 
 
